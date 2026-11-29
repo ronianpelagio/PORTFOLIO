@@ -1,7 +1,7 @@
 'use client'
 
-// Third-party Imports
-import { motion, useMotionValue, useSpring, useTransform } from 'motion/react'
+// React Imports
+import { useRef, useState } from 'react'
 
 import GithubIcon from '@/assets/svg/github-icon'
 import LinkedinIcon from '@/assets/svg/linkedin-icon'
@@ -16,41 +16,65 @@ const SOCIALS = [
 ]
 
 const ProfilePanel = () => {
-  const mouseX = useMotionValue(0.5)
-  const mouseY = useMotionValue(0.5)
-  const springX = useSpring(mouseX, { stiffness: 150, damping: 20, mass: 0.5 })
-  const springY = useSpring(mouseY, { stiffness: 150, damping: 20, mass: 0.5 })
-
-  const translateX = useTransform(springX, [0, 1], [20, -20])
-  const translateY = useTransform(springY, [0, 1], [20, -20])
+  const containerRef = useRef<HTMLDivElement>(null)
+  const overlayRef   = useRef<HTMLDivElement>(null)
+  const [isInside, setIsInside] = useState(false)
 
   const handleMouseMove = (event: React.MouseEvent<HTMLDivElement>) => {
-    const bounds = event.currentTarget.getBoundingClientRect()
+    if (!containerRef.current || !overlayRef.current) return
+    const { left, top } = containerRef.current.getBoundingClientRect()
+    const x = event.clientX - left
+    const y = event.clientY - top
 
-    mouseX.set((event.clientX - bounds.left) / bounds.width)
-    mouseY.set((event.clientY - bounds.top) / bounds.height)
+    // Reveal the overlay only under the cursor — sharp centre, soft fade outward
+    overlayRef.current.style.maskImage =
+      `radial-gradient(circle 200px at ${x}px ${y}px, black 30%, transparent 90%)`
   }
 
+  const handleMouseEnter = () => setIsInside(true)
+
   const handleMouseLeave = () => {
-    mouseX.set(0.5)
-    mouseY.set(0.5)
+    setIsInside(false)
+    if (overlayRef.current) overlayRef.current.style.maskImage = ''
   }
 
   return (
     <div className='flex h-full flex-col justify-end overflow-hidden'>
-      <div className='relative h-full w-full overflow-hidden rounded-3xl'>
-        <img src='/images/services/service-bg.webp' alt='Ronian Pelagio' className='h-full object-cover' />
+      <div
+        ref={containerRef}
+        className='relative h-full w-full overflow-hidden rounded-3xl cursor-crosshair'
+        onMouseMove={handleMouseMove}
+        onMouseEnter={handleMouseEnter}
+        onMouseLeave={handleMouseLeave}
+      >
+       
 
-        <motion.div
-          className='absolute bottom-0 max-lg:left-1/2 max-lg:-translate-x-1/2'
-          style={{ x: translateX, y: translateY }}
-          whileHover={{ scale: 1.1 }}
-          transition={{ scale: { duration: 0.4, ease: 'easeOut' } }}
-          onMouseMove={handleMouseMove}
-          onMouseLeave={handleMouseLeave}
+        {/* Base profile photo — always sharp, never touched */}
+        <div className='absolute bottom-0 max-lg:left-1/2 max-lg:-translate-x-1/2'>
+          <img
+            src='/images/services/services-profile.webp'
+            alt='Ronian Pelagio'
+            className='max-w-120 object-cover'
+          />
+        </div>
+
+        {/* Puzzle overlay — only visible under the cursor via radial mask */}
+        <div
+          ref={overlayRef}
+          className='absolute bottom-0 max-lg:left-1/2 max-lg:-translate-x-1/2 pointer-events-none'
+          style={{
+            opacity: isInside ? 1 : 0,
+            transition: 'opacity 0.3s ease',
+            maskImage: 'radial-gradient(circle 0px at 50% 50%, black 0%, transparent 0%)',
+          }}
         >
-          <img src='/images/services/services-profile.webp' alt='Ronian Pelagio' className='max-w-120 object-cover' />
-        </motion.div>
+          <img
+            src='/images/hire-me/profile_overlay.png'
+            alt='Profile overlay'
+            className='max-w-120 object-cover'
+            draggable={false}
+          />
+        </div>
 
         <div className='absolute inset-x-0 bottom-0 flex justify-center'>
           <Badge

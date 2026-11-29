@@ -19,7 +19,7 @@ type ExperienceEntry = {
 const EXPERIENCES: ExperienceEntry[] = [
   {
     index: '01',
-    logo: '/images/experience/lysto-logo.png',
+    logo: '/images/icons/ring_logo_nobg.png',
     company: 'Lysto',
     role: 'Game Tester',
     period: 'Work experience',
@@ -30,7 +30,7 @@ const EXPERIENCES: ExperienceEntry[] = [
   },
   {
     index: '02',
-    logo: '/images/experience/atlas-logo.webp',
+    logo: '/images/icons/star_icon_nobg.png',
     company: 'Atlas Capture',
     role: 'Data Annotator',
     period: 'Experience',
@@ -42,7 +42,7 @@ const EXPERIENCES: ExperienceEntry[] = [
   },
   {
     index: '03',
-    logo: '/images/experience/eturismo-logo.png',
+    logo: '/images/icons/church_pin_nobg.png',
     company: 'ETurismo',
     role: 'Mobile Application Project',
     period: 'Hands-on experience',
@@ -53,7 +53,7 @@ const EXPERIENCES: ExperienceEntry[] = [
   },
   {
     index: '04',
-    logo: '/images/experience/moonari-logo.png',
+    logo: '/images/icons/moon_hearts_nobg.png',
     company: 'Couples Mobile Application',
     role: 'Mobile Application Project',
     period: 'Hands-on experience',
@@ -64,7 +64,7 @@ const EXPERIENCES: ExperienceEntry[] = [
   },
   {
     index: '05',
-    logo: '/images/experience/community-logo.png',
+    logo: '/images/icons/people_ring_nobg.png',
     company: 'CommUnity',
     role: 'Mobile Application Project',
     period: 'Hands-on experience',
@@ -75,7 +75,7 @@ const EXPERIENCES: ExperienceEntry[] = [
   },
   {
     index: '06',
-    logo: '/images/experience/plsp-logo.jpg',
+    logo: '/images/icons/itso_seal_nobg.png',
     company: 'Pamantasan ng Lungsod ng San Pablo',
     role: 'BS Information Technology - 4E',
     period: 'Ongoing',

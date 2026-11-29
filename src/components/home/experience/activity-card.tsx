@@ -83,12 +83,12 @@ const BRAND_LOGOS = Array.from({ length: 20 }, (_, index) => {
 })
 
 const EXPERIENCE_LOGOS = [
-  { src: '/images/experience/lysto-logo.png', alt: 'Lysto logo', isProjectLogo: true },
-  { src: '/images/experience/atlas-logo.webp', alt: 'Atlas Capture logo', isProjectLogo: true },
-  { src: '/images/experience/moonari-logo.png', alt: 'Moonari app logo', isProjectLogo: true },
-  { src: '/images/experience/eturismo-logo.png', alt: 'ETurismo app logo', isProjectLogo: true },
-  { src: '/images/experience/community-logo.png', alt: 'CommUnity app logo', isProjectLogo: true },
-  { src: '/images/experience/plsp-logo.jpg', alt: 'Pamantasan ng Lungsod ng San Pablo logo', isProjectLogo: true }
+  { src: '/images/icons/ring_logo_bw_nobg.png', alt: 'Lysto logo', isProjectLogo: true },
+  { src: '/images/icons/star_icon_bw_nobg.png', alt: 'Atlas Capture logo', isProjectLogo: true },
+  { src: '/images/icons/moon_hearts_bw_nobg.png', alt: 'Moonari app logo', isProjectLogo: true },
+  { src: '/images/icons/church_pin_bw_nobg.png', alt: 'ETurismo app logo', isProjectLogo: true },
+  { src: '/images/icons/people_ring_bw_nobg.png', alt: 'CommUnity app logo', isProjectLogo: true },
+  { src: '/images/icons/itso_seal_bw_nobg.png', alt: 'Pamantasan ng Lungsod ng San Pablo logo', isProjectLogo: true }
 ]
 
 const LOGO_ROWS = [

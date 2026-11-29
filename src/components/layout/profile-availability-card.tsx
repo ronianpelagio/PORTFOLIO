@@ -4,10 +4,18 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
 const ProfileAvailabilityCard = () => {
   return (
     <div className='flex items-center gap-3 py-2 pr-4 pl-2'>
-      <Avatar size='lg'>
-        <AvatarImage src='/images/hire-me/profile.webp' alt='Ronian Pelagio' />
-        <AvatarFallback>RP</AvatarFallback>
-      </Avatar>
+      <span className='group/avatar relative size-10 shrink-0'>
+        <Avatar size='lg'>
+          <AvatarImage src='/images/hire-me/profile.webp' alt='Ronian Pelagio' />
+          <AvatarFallback>RP</AvatarFallback>
+        </Avatar>
+        <img
+          src='/images/hire-me/profile_overlay.png'
+          alt=''
+          aria-hidden='true'
+          className='pointer-events-none absolute inset-0 z-10 size-10 rounded-full object-cover opacity-0 transition-opacity duration-200 group-hover/avatar:opacity-100'
+        />
+      </span>
 
       <div className='text-left'>
         <p className='text-sm font-medium'>Ronian Pelagio</p>
