@@ -26,7 +26,7 @@ const EXPERIENCES: ExperienceEntry[] = [
     stack: ['Game Testing', 'Bug Reporting', 'Regression Testing', 'Gameplay Feedback'],
     achievement: 'Identified and documented gameplay and UI issues',
     description:
-      'Tested builds for bugs, crashes, and gameplay or UI issues; wrote actionable reports with reproduction steps and evidence, retested fixes for regressions, and shared player-focused feedback on gameplay, balance, and user experience.'
+      'Tested builds for bugs, crashes, and gameplay or UI issues; create a video gameplay feedback and wrote actionable reports with reproduction steps and evidence, retested fixes for regressions, and shared player-focused feedback on gameplay, balance, and user experience.'
   },
   {
     index: '02',
