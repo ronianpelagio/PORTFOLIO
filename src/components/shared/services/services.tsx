@@ -14,7 +14,7 @@ import { Accordion, AccordionItem, AccordionPanel, AccordionTrigger } from '@/co
 const SERVICES = [
   {
     title: 'Mobile App Development',
-    image: '/images/services/thumb-01.webp',
+    image: '/images/services/etorismo_1_mobile-app.png',
     duration: '1 to 3 weeks',
     tools: ['React Native', 'Expo', 'Expo Router'],
     description:
@@ -22,28 +22,28 @@ const SERVICES = [
   },
   {
     title: 'Backend Integration',
-    image: '/images/services/thumb-02.webp',
+    image: '/images/services/etorismo_2_backend-integration.png',
     duration: '2 to 4 weeks',
     tools: ['Supabase', 'PostgreSQL', 'REST'],
     description: 'I integrate authentication, database operations, storage, and realtime functionality.'
   },
   {
     title: 'Database Development',
-    image: '/images/services/thumb-03.webp',
+    image: '/images/services/etorismo_3_database.png',
     duration: '1 to 2 weeks',
     tools: ['SQL', 'PostgreSQL', 'Supabase'],
     description: 'I design and implement structured data models, queries, and application workflows.'
   },
   {
     title: 'UI and UX Implementation',
-    image: '/images/services/thumb-04.webp',
+    image: '/images/services/etorismo_4_ui-ux.png',
     duration: '3 to 6 weeks',
     tools: ['React Native', 'TypeScript', 'Responsive UI'],
     description: 'I turn requirements into accessible, consistent, and user-friendly application interfaces.'
   },
   {
     title: 'Testing and Debugging',
-    image: '/images/services/thumb-05.webp',
+    image: '/images/services/etorismo_5_testing-debugging.png',
     duration: '1 to 3 weeks',
     tools: ['VS Code', 'Git', 'GitHub'],
     description: 'I test application behavior, troubleshoot issues, and maintain clear project documentation.'

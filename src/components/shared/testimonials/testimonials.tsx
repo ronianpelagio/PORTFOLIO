@@ -24,7 +24,7 @@ const TESTIMONIALS: Testimonial[] = [
     quote:
       'I am motivated to build functional, reliable applications and improve through every project.',
     name: 'Ronian Pelagio',
-    role: 'Developer | Data Annotator',
+    role: 'Developer',
     avatar: '/images/testimonials/avatar-01.webp'
   },
   {
@@ -32,14 +32,14 @@ const TESTIMONIALS: Testimonial[] = [
       'JavaScript and TypeScript are my foundation for creating maintainable software.',
     name: 'Ronian Pelagio',
     role: 'Web & Mobile Development',
-    avatar: '/images/testimonials/avatar-02.webp'
+    avatar: '/images/testimonials/js_ts_logo.png'
   },
   {
     quote:
       'I enjoy working with React Native and Supabase to deliver practical, user-friendly experiences.',
     name: 'Ronian Pelagio',
     role: 'React Native & Supabase',
-    avatar: '/images/testimonials/avatar-03.webp'
+    avatar: '/images/testimonials/rn_supabase.png'
   }
 ]
 

@@ -20,6 +20,19 @@ function generateSlug(text: string): string {
 const PROSE_WIDTH = 'mx-auto w-full max-w-xl'
 
 const components: MDXRemoteProps['components'] = {
+  CommUnityGallery: ({ images }: { images: string[] }) => (
+    <div className='mx-auto my-8 grid w-full max-w-5xl grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3'>
+      {images.map((src, index) => (
+        <img
+          key={src}
+          src={src}
+          alt={`CommUnity app screen ${index + 1}`}
+          className='h-auto w-full rounded-2xl border shadow-sm'
+          loading='lazy'
+        />
+      ))}
+    </div>
+  ),
   h1: ({ children }) => <h1 className={cn(PROSE_WIDTH, 'text-4xl font-bold')}>{children}</h1>,
   h2: ({ children }) => {
     const slug = generateSlug(children as string)

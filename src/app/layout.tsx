@@ -41,7 +41,7 @@ const satoshi = localFont({
 export const metadata: Metadata = {
   title: {
     template: '%s - Ronian Pelagio',
-    default: 'Ronian Pelagio - Developer | Data Annotator'
+    default: 'Ronian Pelagio - Developer '
   },
   description:
     'Portfolio of Ronian Pelagio, a developer and data annotator specializing in React Native, TypeScript, Supabase, and PostgreSQL.',
@@ -91,7 +91,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: {
       template: '%s - Ronian Pelagio',
-      default: 'Ronian Pelagio - Developer | Data Annotator'
+      default: 'Ronian Pelagio - Developer'
     },
     description:
     'Portfolio of Ronian Pelagio, a developer and data annotator specializing in React Native, TypeScript, Supabase, and PostgreSQL.',
@@ -112,7 +112,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: {
       template: '%s - Ronian Pelagio',
-      default: 'Ronian Pelagio - Developer | Data Annotator'
+      default: 'Ronian Pelagio - Developer'
     },
     description:
       'Portfolio of Ronian Pelagio, a developer and data annotator specializing in React Native, TypeScript, Supabase, and PostgreSQL.'

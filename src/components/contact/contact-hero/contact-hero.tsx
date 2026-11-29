@@ -96,7 +96,7 @@ const ContactHero = () => {
               <p className='flex items-center gap-2 font-medium'>
                 Ronian Pelagio
                 <span className='bg-muted-foreground inline-block size-2 rounded-full' />
-                <span className='text-muted-foreground font-normal'>Developer | Data Annotator</span>
+                <span className='text-muted-foreground font-normal'>Developerr</span>
               </p>
 
               <div className='flex items-center gap-1'>

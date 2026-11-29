@@ -75,10 +75,26 @@ const buildContributionGrid = (cells: ContributionCell[]) => {
 const BRAND_LOGOS = Array.from({ length: 20 }, (_, index) => {
   const position = String(index + 1).padStart(2, '0')
 
-  return { src: `/images/experience/img-${position}.webp`, alt: `Tech stack logo ${position}` }
+  return {
+    src: `/images/experience/img-${position}.webp`,
+    alt: `Tech stack logo ${position}`,
+    isProjectLogo: false
+  }
 })
 
-const LOGO_ROWS = [BRAND_LOGOS.slice(0, 10), BRAND_LOGOS.slice(10)]
+const EXPERIENCE_LOGOS = [
+  { src: '/images/experience/lysto-logo.png', alt: 'Lysto logo', isProjectLogo: true },
+  { src: '/images/experience/atlas-logo.webp', alt: 'Atlas Capture logo', isProjectLogo: true },
+  { src: '/images/experience/moonari-logo.png', alt: 'Moonari app logo', isProjectLogo: true },
+  { src: '/images/experience/eturismo-logo.png', alt: 'ETurismo app logo', isProjectLogo: true },
+  { src: '/images/experience/community-logo.png', alt: 'CommUnity app logo', isProjectLogo: true },
+  { src: '/images/experience/plsp-logo.jpg', alt: 'Pamantasan ng Lungsod ng San Pablo logo', isProjectLogo: true }
+]
+
+const LOGO_ROWS = [
+  [...BRAND_LOGOS.slice(0, 10), ...EXPERIENCE_LOGOS.slice(0, 3)],
+  [...BRAND_LOGOS.slice(10), ...EXPERIENCE_LOGOS.slice(3)]
+]
 
 const ActivityCard = async () => {
   const contributionCells = await fetchGitHubContributions(2026)
@@ -155,7 +171,11 @@ const ActivityCard = async () => {
                   key={`${logo.src}-${logoIndex}`}
                   className='bg-background flex size-16 shrink-0 items-center justify-center rounded-md'
                 >
-                  <img src={logo.src} alt={logo.alt} className='size-10 grayscale' />
+                  <img
+                    src={logo.src}
+                    alt={logo.alt}
+                    className={cn('size-10', !logo.isProjectLogo && 'grayscale')}
+                  />
                 </div>
               ))}
             </div>

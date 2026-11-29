@@ -4,11 +4,34 @@ import Timeline from '@/components/ui/timeline'
 import ActivityCard from './activity-card'
 import ExperienceTimelineItem from './experience-timeline-item'
 
-const EXPERIENCES = [
+type ExperienceEntry = {
+  index: string
+  logo: string
+  company: string
+  role: string
+  period: string
+  status?: { text: string; tone: 'positive' | 'accent' }
+  stack: string[]
+  achievement: string
+  description: string
+}
+
+const EXPERIENCES: ExperienceEntry[] = [
   {
     index: '01',
-    logo: '/images/features/logo-01.webp',
-    company: 'Encord',
+    logo: '/images/experience/lysto-logo.png',
+    company: 'Lysto',
+    role: 'Game Tester',
+    period: 'Work experience',
+    stack: ['Game Testing', 'Bug Reporting', 'Regression Testing', 'Gameplay Feedback'],
+    achievement: 'Identified and documented gameplay and UI issues',
+    description:
+      'Tested builds for bugs, crashes, and gameplay or UI issues; wrote actionable reports with reproduction steps and evidence, retested fixes for regressions, and shared player-focused feedback on gameplay, balance, and user experience.'
+  },
+  {
+    index: '02',
+    logo: '/images/experience/atlas-logo.webp',
+    company: 'Atlas Capture',
     role: 'Data Annotator',
     period: 'Experience',
     status: { text: 'Present', tone: 'positive' as const },
@@ -18,8 +41,8 @@ const EXPERIENCES = [
       'Performed episode-based annotation tasks, followed project guidelines, and monitored output quality and consistency.'
   },
   {
-    index: '02',
-    logo: '/images/features/logo-02.webp',
+    index: '03',
+    logo: '/images/experience/eturismo-logo.png',
     company: 'ETurismo',
     role: 'Mobile Application Project',
     period: 'Hands-on experience',
@@ -29,8 +52,8 @@ const EXPERIENCES = [
       'Developed digital museum exploration with QR identification, audio narration, 3D presentation, offline access, and admin modules.'
   },
   {
-    index: '03',
-    logo: '/images/features/logo-03.webp',
+    index: '04',
+    logo: '/images/experience/moonari-logo.png',
     company: 'Couples Mobile Application',
     role: 'Mobile Application Project',
     period: 'Hands-on experience',
@@ -40,8 +63,19 @@ const EXPERIENCES = [
       'Designed partner pairing, shared calendar, messaging, activity status, anniversaries, and synchronized photo and video memories.'
   },
   {
-    index: '04',
-    logo: '/images/features/logo-04.webp',
+    index: '05',
+    logo: '/images/experience/community-logo.png',
+    company: 'CommUnity',
+    role: 'Mobile Application Project',
+    period: 'Hands-on experience',
+    stack: ['React Native', 'Expo', 'TypeScript'],
+    achievement: 'Built a community engagement mobile interface',
+    description:
+      'Designed and developed community feeds, tasks, posts, profiles, organization information, and contact request experiences.'
+  },
+  {
+    index: '06',
+    logo: '/images/experience/plsp-logo.jpg',
     company: 'Pamantasan ng Lungsod ng San Pablo',
     role: 'BS Information Technology - 4E',
     period: 'Ongoing',

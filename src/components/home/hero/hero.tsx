@@ -31,7 +31,7 @@ const Hero = () => {
             <h1 className='mb-2 text-4xl font-semibold tracking-tight sm:text-5xl lg:text-[64px] lg:font-bold'>
               <GreetingWord />I am Ronian 👋🏻
             </h1>
-            <p className='text-muted-foreground text-xl font-medium sm:text-2xl lg:text-3xl'>Developer | Data Annotator</p>
+            <p className='text-muted-foreground text-xl font-medium sm:text-2xl lg:text-3xl'>Developer</p>
             <p className='mb-8 max-w-2xl text-base'>
               Motivated Information Technology student and developer based in the Philippines. I build mobile applications
               with React Native, Expo, TypeScript, Supabase, and PostgreSQL.
@@ -40,7 +40,7 @@ const Hero = () => {
               <Button
                 variant='outline'
                 className='hover:bg-background dark:bg-background hover:text-accent h-11 rounded-full px-4 text-base'
-                render={<a href='/Ronian_Pelagio_Resume.pdf' download />}
+                render={<a href='/Ronian_Pelagio_CV.pdf' download='Ronian_Pelagio_CV.pdf' />}
                 nativeButton={false}
               >
                 Download CV

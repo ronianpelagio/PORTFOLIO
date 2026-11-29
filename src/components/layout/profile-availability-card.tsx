@@ -11,7 +11,7 @@ const ProfileAvailabilityCard = () => {
 
       <div className='text-left'>
         <p className='text-sm font-medium'>Ronian Pelagio</p>
-        <p className='text-muted-foreground text-xs'>Developer | Data Annotator</p>
+        <p className='text-muted-foreground text-xs'>Developer</p>
       </div>
 
       <span className='ml-2 flex items-center gap-1.5 text-sm font-medium whitespace-nowrap text-foreground'>

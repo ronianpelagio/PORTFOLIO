@@ -97,7 +97,7 @@ const ProfileCard = ({ className }: { className?: string }) => {
             <CardContent className='relative flex h-full flex-col justify-between gap-6'>
               <div>
                 <p className='text-xs text-white/60'>Ronian Pelagio</p>
-                <h3 className='text-base font-medium'>Developer | Data Annotator</h3>
+                <h3 className='text-base font-medium'>Developer</h3>
               </div>
 
               <div className='flex items-end justify-between gap-3'>

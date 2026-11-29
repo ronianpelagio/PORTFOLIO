@@ -24,7 +24,7 @@ const PHOTOS = [
     expanded: '-translate-y-18 scale-110'
   },
   {
-    src: '/images/case-study/project-01.jpg',
+    src: '/images/case-study/commununity/commununity-cover.png',
     collapsed: '-rotate-[2deg] -translate-y-[38%]',
     hover:
       'group-hover/folder:-rotate-[3deg] group-hover/folder:-translate-y-[42%] group-hover/folder:-translate-x-1 group-hover/folder:scale-90',
